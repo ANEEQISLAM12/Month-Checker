@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAYS IN MONTH CHECKER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center><button onclick="checkMonth()">Click here to check the <br> number of days in a month</button></center>
+</body>
+</html>
+
+<script>
+
+    function checkMonth(){
+    let month = prompt("Enter a month")
+    month = month.toUpperCase()
+
+    if (month == "JANUARY"||month == "MARCH"||month == "MAY"||month == "JULY"|| month == "AUGUST"||month == "OCTOBER"||month == "DECEMBER") {
+        alert(month + " has 31 days")
+        } else if (
+        month == "SEPTEMBER"||month == "APRIL"||month == "JUNE"||month == "NOVEMBER") {
+            alert(`${month} has 30 days`)
+        } else if (month == "FEBRUARY") {
+            alert(`${month} has 28 days and it has 29 days in a leap year`)
+        } else {
+            alert("Invalid month name")
+        }
+    }
+    </script>
+    
